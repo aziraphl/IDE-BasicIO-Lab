@@ -5,13 +5,18 @@ using namespace std;
 	int main (){
     string ngalansaboang; 
 	int age;
+	int year = 2025;
 	
-	cout << "e enter imong buo nga ngalan: " ; 
+	cout << "Enter your full name: " ; 
 	getline (cin, ngalansaboang) ;
-	cout << "e enter pod imong edad: "; 
+	
+	cout << "Enter your age: "; 
 	cin >> age;
-
-    cout << "Hello " << ngalansaboang << ", You are" << age << "years old!" << endl;
+	
+	int yearkatong60 = year + (60-age);
+    cout << "Hello " << ngalansaboang << ", You are " << age << " years old!" << endl;
+    cout << "Hello you will turn " << age << " Years old in the year " << yearkatong60 << "." << endl;
+    
 	  return 0;
 }
 
